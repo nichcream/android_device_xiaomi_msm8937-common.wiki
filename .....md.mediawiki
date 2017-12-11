@@ -1,5 +1,6 @@
 TODO:
-'''Fix deep sleep (sensor wakelock issue)'''
-Update Graphics, Media, Audio blobs to O so we can drop forked HAL
-Switch to rebased kernel
+
+'''Fix deep sleep (sensor wakelock issue)'''<br>
+Update Graphics, Media, Audio blobs to O so we can drop forked HAL<br>
+Switch to rebased kernel<br>
 ..?
