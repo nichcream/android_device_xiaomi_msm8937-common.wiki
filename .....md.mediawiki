@@ -1,7 +1,7 @@
 TODO:<br>
 <s>
 Boot<br>
-Fix random reboot (UPD: my bad, it's caused by Magisk 14.5 :p)
+Fix random reboot (UPD: my bad, it's caused by Magisk 14.5 :p)<br>
 Fix crashy camera (same timespec bug in N)<br>
 Fix exFAT external storage<br>
 </s>
