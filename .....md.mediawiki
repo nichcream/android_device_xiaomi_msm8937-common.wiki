@@ -9,6 +9,7 @@ YouTube app not opening (UPD: Fixed with missing DRM hidl service)<br>
 '''Fix deep sleep (sensor wakelock issue)'''<br>
 Incorrect BT address<br>
 Maps.ME app not rendering map (loc related?)<br>
+Shims aren't being applied to the location blobs thus crash (bionic issue?)<br>
 Update blobs from MI A1<br>
 Switch to rebased kernel<br>
 Drop legacy audio, media, display HALs<br>
