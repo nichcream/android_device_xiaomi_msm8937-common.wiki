@@ -6,6 +6,8 @@ Fix crashy camera (same timespec bug in N)<br>
 Fix exFAT external storage<br>
 </s>
 '''Fix deep sleep (sensor wakelock issue)'''<br>
+Incorrect BT address<br>
+Maps.ME app not rendering map (loc related?)<br>
 Update blobs from MI A1<br>
 Switch to rebased kernel<br>
 Drop legacy audio, media, display HALs<br>
