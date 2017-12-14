@@ -3,6 +3,7 @@ TODO/issues:<br>
 Boot<br>
 Random reboot (UPD: my bad, it's caused by Magisk 14.5 :p)<br>
 Crashy camera (same timespec bug in N)<br>
+Tethering not working (UPD: Fixed with hostapd configs added)<br>
 exFAT external storage fail to mount<br>
 YouTube app not opening (UPD: Fixed with missing DRM hidl service)<br>
 </s>
