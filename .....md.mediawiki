@@ -1,9 +1,9 @@
-TODO:<br>
+TODO/issues:<br>
 <s>
 Boot<br>
-Fix random reboot (UPD: my bad, it's caused by Magisk 14.5 :p)<br>
-Fix crashy camera (same timespec bug in N)<br>
-Fix exFAT external storage<br>
+Random reboot (UPD: my bad, it's caused by Magisk 14.5 :p)<br>
+Crashy camera (same timespec bug in N)<br>
+exFAT external storage fail to mount<br>
 YouTube app not opening (UPD: Fixed with missing DRM hidl service)<br>
 </s>
 '''Fix deep sleep (sensor wakelock issue)'''<br>
