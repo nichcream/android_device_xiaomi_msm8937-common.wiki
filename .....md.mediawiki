@@ -14,5 +14,5 @@ Maps.ME app not rendering map (loc related?)<br>
 Shims aren't being applied to the location blobs thus crash (bionic issue?)<br>
 Switch to rebased kernel<br>
 Drop legacy audio, media, display HALs<br>
-VoLTE support without dirty external tricks<br>
+VoLTE support preferably without dirty external tricks<br>
 ..?
