@@ -15,4 +15,5 @@ Shims aren't being applied to the location blobs thus crash (bionic issue?)<br>
 Switch to rebased kernel<br>
 Drop legacy audio, media, display HALs<br>
 VoLTE support preferably without dirty external tricks<br>
+Binderized goodix fp blobs/hals from MI A1<br>
 ..?
