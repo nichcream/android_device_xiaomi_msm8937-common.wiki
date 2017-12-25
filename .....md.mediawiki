@@ -15,9 +15,10 @@ Drop legacy audio, media, display HALs<br>
 '''New blobs have missing symbols'''<br>
 '''Remove QtiTether app'''<br>
 '''Fix deep sleep (sensor wakelock issue)'''<br>
+Update init.qcom.sh for binary changes<br>
 Ril, ims, thermal from tissot<br>
 Maps.ME app not rendering map (loc related?)<br>
-Graphics, DRM from tissot<br>
+Graphics, DRM, BT from tissot<br>
 VoLTE support preferably without dirty external tricks<br>
 Binderized goodix fp blobs/hals from MI A1<br>
 ..?
