@@ -13,9 +13,7 @@ Drop legacy audio, media, display HALs<br>
 </s>
 '''Rebased kernel is causing soft brick'''<br>
 '''New blobs have missing symbols'''<br>
-'''Remove QtiTether app'''<br>
 '''Fix deep sleep (sensor wakelock issue)'''<br>
-Update init.qcom.sh for binary changes<br>
 Ril, ims, thermal from tissot<br>
 Maps.ME app not rendering map (loc related?)<br>
 Graphics, DRM, BT from tissot<br>
