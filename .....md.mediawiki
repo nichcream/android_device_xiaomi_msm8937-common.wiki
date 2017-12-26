@@ -14,7 +14,7 @@ Drop legacy audio, media, display HALs<br>
 '''Rebased kernel is causing soft brick'''<br>
 '''New blobs have missing symbols'''<br>
 '''Fix deep sleep (sensor wakelock issue)'''<br>
-Ril, ims, thermal from tissot<br>
+Ril, modem, ims, thermal from tissot<br>
 Maps.ME app not rendering map (loc related?)<br>
 Graphics, DRM, BT from tissot<br>
 VoLTE support preferably without dirty external tricks<br>
