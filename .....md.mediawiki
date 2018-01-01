@@ -7,16 +7,13 @@ Tethering not working (UPD: Fixed with hostapd configs added)<br>
 exFAT external storage fail to mount<br>
 YouTube app not opening (UPD: Fixed with missing DRM hidl service)<br> 
 Incorrect BT address<br>
-Update blobs from MI A1<br>
+Update common QC blobs from MI A1<br>
 Switch to rebased kernel<br>
 Drop legacy audio, media, display HALs<br>
 </s>
-'''Rebased kernel is causing soft brick'''<br>
-'''New blobs have missing symbols'''<br>
 '''Fix deep sleep (sensor wakelock issue)'''<br>
-Ril, modem, ims, thermal from tissot<br>
 Maps.ME app not rendering map (loc related?)<br>
-Graphics, DRM, BT from tissot<br>
+Graphics, DRM from tissot<br>
 VoLTE support preferably without dirty external tricks<br>
 Binderized goodix fp blobs/hals from MI A1<br>
 ..?
