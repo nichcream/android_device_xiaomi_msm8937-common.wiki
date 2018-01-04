@@ -14,7 +14,7 @@ Drop legacy audio, media, display HALs<br>
 '''Fix deep sleep'''<br>
 Janky camera<br>
 FP not working<br>
-LTE data<br>
+LTE data not working<br>
 Maps.ME app not rendering map (loc related?)<br>
 Graphics, DRM from tissot<br>
 VoLTE support preferably without dirty external tricks<br>
