@@ -11,7 +11,10 @@ Update common QC blobs from MI A1<br>
 Switch to rebased kernel<br>
 Drop legacy audio, media, display HALs<br>
 </s>
-'''Fix deep sleep (sensor wakelock issue)'''<br>
+'''Fix deep sleep'''<br>
+Janky camera<br>
+FP not working<br>
+LTE data<br>
 Maps.ME app not rendering map (loc related?)<br>
 Graphics, DRM from tissot<br>
 VoLTE support preferably without dirty external tricks<br>
