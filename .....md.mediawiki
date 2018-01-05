@@ -13,10 +13,7 @@ Drop legacy audio, media, display HALs<br>
 </s>
 '''Fix deep sleep'''<br>
 Janky camera<br>
-FP not working<br>
-LTE data not working<br>
-Maps.ME app not rendering map (loc related?)<br>
-Graphics, DRM from tissot<br>
+Maps.ME app not rendering map (OpenGL renderer issue, workaround this by changing to OpenGL (skia) under Dev Options)<br>
 VoLTE support preferably without dirty external tricks<br>
 Binderized goodix fp blobs/hals from MI A1<br>
 ..?
