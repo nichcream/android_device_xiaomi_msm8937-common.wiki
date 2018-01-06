@@ -1,4 +1,5 @@
 TODO/issues:<br>
+vendor/lib/vendor.qti.hardware.radio.atcmdfwd@1.0_vendor.so
 <s>
 Boot<br>
 Random reboot (UPD: my bad, it's caused by Magisk 14.5 :p)<br>
