@@ -12,7 +12,8 @@ Switch to rebased kernel<br>
 Drop legacy audio, media, display HALs<br>
 Really janky camera (UPD: Fixed by disabling QCameraDisplay)<br>
 </s>
-'''Fix deep sleep'''<br>
+deep sleep not working<br>
+ ROM side patches needed as 8.1 saw deep sleep working
 Camera hang for certain launches<br>
  HWComposer nags during this phenomenon
   W/HwcComposer(470): command 0x2040000 generated error 7
