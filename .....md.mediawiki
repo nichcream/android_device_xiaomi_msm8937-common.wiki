@@ -29,5 +29,6 @@ BT Mac incorrect<br>
 Maps.ME app not rendering map (OpenGL renderer issue, workaround this by changing to OpenGL (skia) under Dev Options)<br>
  ROM side patches needed as 8.1 saw rendering working well
 VoLTE support preferably without dirty external tricks<br>
+ Apparently now it works but doesn't work in the subsequent boot(?)
 Binderized goodix fp blobs/hals from MI A1<br>
 ..?
