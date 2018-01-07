@@ -27,6 +27,7 @@ BT Mac incorrect<br>
  ro.qualcomm.bt.hci_transport: smd
  Failed to open the /sys/devices/platform/wcnss_wlan.0/smd_channel_ready
 Maps.ME app not rendering map (OpenGL renderer issue, workaround this by changing to OpenGL (skia) under Dev Options)<br>
+ ROM side patches needed as 8.1 saw rendering working well
 VoLTE support preferably without dirty external tricks<br>
 Binderized goodix fp blobs/hals from MI A1<br>
 ..?
