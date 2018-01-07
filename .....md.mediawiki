@@ -1,5 +1,4 @@
 TODO/issues:<br>
-vendor/lib/vendor.qti.hardware.radio.atcmdfwd@1.0_vendor.so
 <s>
 Boot<br>
 Random reboot (UPD: my bad, it's caused by Magisk 14.5 :p)<br>
@@ -11,9 +10,14 @@ Incorrect BT address<br>
 Update common QC blobs from MI A1<br>
 Switch to rebased kernel<br>
 Drop legacy audio, media, display HALs<br>
+Really janky camera (UPD: Fixed by disabling QCameraDisplay)<br>
 </s>
 '''Fix deep sleep'''<br>
-Janky camera<br>
+Camera hang for certain launches<br>
+BT Mac incorrect<br>
+ hci_qcomm_init
+ ro.qualcomm.bt.hci_transport: smd
+ Failed to open the /sys/devices/platform/wcnss_wlan.0/smd_channel_ready
 Maps.ME app not rendering map (OpenGL renderer issue, workaround this by changing to OpenGL (skia) under Dev Options)<br>
 VoLTE support preferably without dirty external tricks<br>
 Binderized goodix fp blobs/hals from MI A1<br>
