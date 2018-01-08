@@ -24,7 +24,8 @@ Camera hang for certain launches<br>
   E/HWComposer(470): presentAndGetReleaseFences: failed for display 0: NotValidated (7)
   W/HWComposer(470): Ignoring duplicate VSYNC event from HWC (t=99395824282)
  This is shown sometimes while simply scrolling through the UI, but makes even more noise with camera display failure
-Maps.ME app not rendering map (OpenGL renderer issue, workaround this by changing to OpenGL (skia) under Dev Options)<br>
+Certain apps not rendering (Eg MiuiCamera, MAPS.me)<br>
+ OpenGL renderer issue, workaround this by changing to OpenGL (skia) under Dev Options
  ROM side patches needed as 8.1 saw rendering working well
 VoLTE support preferably without dirty external tricks<br>
  Apparently now it works but doesn't work in the subsequent boot(?)
