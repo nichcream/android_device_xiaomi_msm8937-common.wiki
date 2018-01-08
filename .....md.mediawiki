@@ -9,8 +9,10 @@ YouTube app not opening (UPD: Fixed with missing DRM hidl service)<br>
 Incorrect BT address<br>
 Update common QC blobs from MI A1<br>
 Switch to rebased kernel<br>
-Drop legacy audio, media, display HALs<br>
-Really janky camera (UPD: Fixed by disabling QCameraDisplay)<br>
+Drop legacy audio, media, display HALs<br></s>
+'''-- after switching to Oreo blobs kernel and HALs --'''<br>
+<s>Really janky camera (UPD: Fixed by disabling QCameraDisplay)<br>
+BT Mac incorrect<br>
 </s>
 deep sleep not working<br>
  ROM side patches needed as 8.1 saw deep sleep working
@@ -22,10 +24,6 @@ Camera hang for certain launches<br>
   E/HWComposer(470): presentAndGetReleaseFences: failed for display 0: NotValidated (7)
   W/HWComposer(470): Ignoring duplicate VSYNC event from HWC (t=99395824282)
  This is shown sometimes while simply scrolling through the UI, but makes even more noise with camera display failure
-BT Mac incorrect<br>
- hci_qcomm_init
- ro.qualcomm.bt.hci_transport: smd
- Failed to open the /sys/devices/platform/wcnss_wlan.0/smd_channel_ready
 Maps.ME app not rendering map (OpenGL renderer issue, workaround this by changing to OpenGL (skia) under Dev Options)<br>
  ROM side patches needed as 8.1 saw rendering working well
 VoLTE support preferably without dirty external tricks<br>
