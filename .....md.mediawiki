@@ -12,9 +12,10 @@ Switch to rebased kernel<br>
 Drop legacy audio, media, display HALs<br></s>
 '''-- after switching to Oreo blobs kernel and HALs --'''<br>
 <s>Really janky camera (UPD: Fixed by disabling QCameraDisplay)<br>
+WiFi Mac incorrect<br>
 BT Mac incorrect<br>
 </s>
-deep sleep not working<br>
+deep sleep not working due to wakelock held by proximity & accelerometer sensors<br>
  ROM side patches needed as 8.1 saw deep sleep working
 Camera hang for certain launches<br>
  HWComposer nags during this phenomenon
