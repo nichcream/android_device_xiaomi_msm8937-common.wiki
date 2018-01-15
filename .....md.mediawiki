@@ -15,8 +15,6 @@ Drop legacy audio, media, display HALs<br></s>
 WiFi Mac incorrect<br>
 BT Mac incorrect<br>
 </s>
-deep sleep not working due to wakelock held by proximity & accelerometer sensors<br>
- ROM side patches needed as 8.1 saw deep sleep working
 Camera hang for certain launches<br>
  HWComposer nags during this phenomenon
   W/SDM(470): HWCDisplay::GetChangedCompositionTypes: Display is not validated
@@ -25,11 +23,10 @@ Camera hang for certain launches<br>
   E/HWComposer(470): presentAndGetReleaseFences: failed for display 0: NotValidated (7)
   W/HWComposer(470): Ignoring duplicate VSYNC event from HWC (t=99395824282)
  This is shown sometimes while simply scrolling through the UI, but makes even more noise with camera display failure
+ 8.1 update: still happens but less frequently, suspecting due to sepolicy granting
+  W/CAM_startsensor(511): type=1400 audit(0.0:3089): avc: granted { read open } for path="/dev/v4l-subdev6" dev="tmpfs" ino=1859 scontext=u:r:init:s0 tcontext=u:object_r:video_device:s0 tclass=chr_file
 Camera HAL3 not working<br>
  Was working before updating to Oreo blobs
-Certain apps not rendering (Eg MiuiCamera, MAPS.me)<br>
- OpenGL renderer issue, workaround this by changing to OpenGL (skia) under Dev Options
- ROM side patches needed as 8.1 saw rendering working well
 VoLTE support preferably without dirty external tricks<br>
  Apparently now it works but doesn't work in the subsequent boot(?)
 Binderized goodix fp blobs/hals from MI A1<br>
