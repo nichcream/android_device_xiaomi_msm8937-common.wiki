@@ -17,5 +17,6 @@ BT Mac incorrect<br>
 </s>
 VoLTE support preferably without dirty external tricks<br>
  Apparently now it works but doesn't work in the subsequent boot(?)
+01-28 23:54:47.058 E/msm8916_platform(477): platform_get_snd_device_backend_index: BE DAI Name Table is not present
 Binderized goodix fp blobs/hals from MI A1<br>
 ..?
