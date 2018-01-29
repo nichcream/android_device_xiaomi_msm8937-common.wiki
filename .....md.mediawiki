@@ -13,8 +13,8 @@ Drop legacy audio, media, display HALs<br></s>
 '''-- after switching to Oreo blobs kernel and HALs --'''<br>
 <s>Really janky camera (UPD: Fixed by disabling QCameraDisplay)<br>
 WiFi Mac incorrect<br>
-BT Mac incorrect<br>
 </s>
+BT Mac incorrect after switching to binderized BT<br>
 Selinux denials during permissive<br>
 Enforce selinux<br>
 VoLTE support preferably without dirty external tricks<br>
