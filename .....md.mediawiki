@@ -1,24 +1,3 @@
 TODO/issues:<br>
 <s>
-Boot<br>
-Random reboot (UPD: my bad, it's caused by Magisk 14.5 :p)<br>
-Crashy camera (same timespec bug in N)<br>
-Tethering not working (UPD: Fixed with hostapd configs added)<br>
-exFAT external storage fail to mount<br>
-YouTube app not opening (UPD: Fixed with missing DRM hidl service)<br> 
-Incorrect BT address<br>
-Update common QC blobs from MI A1<br>
-Switch to rebased kernel<br>
-Drop legacy audio, media, display HALs<br></s>
-'''-- after switching to Oreo blobs kernel and HALs --'''<br>
-<s>Really janky camera (UPD: Fixed by disabling QCameraDisplay)<br>
-WiFi Mac incorrect<br>
-</s>
 BT Mac incorrect after switching to binderized BT<br>
-Selinux denials during permissive<br>
-Enforce selinux<br>
-VoLTE support preferably without dirty external tricks<br>
- Apparently now it works but doesn't work in the subsequent boot(?)
-01-28 23:54:47.058 E/msm8916_platform(477): platform_get_snd_device_backend_index: BE DAI Name Table is not present<br>
-Binderized goodix fp blobs/hals from MI A1<br>
-..?
