@@ -3,4 +3,7 @@ TODO/issues:<br>
 Dark video recording (solve with reduced min shutter speed in sunny_s5k3l8 + hack in camera HAL for min 10fps)<br>
 </s>
 BT Mac incorrect after switching to binderized BT<br>
+
+Possibly impossible to fix:<br>
 Preview corruption in SnapdragonCam video recording in low light<br>
+Incorrect max fps of 24 (should be 30) reported in CamApi2 which caused camera in several apps to fail if 30fps requested<br>
