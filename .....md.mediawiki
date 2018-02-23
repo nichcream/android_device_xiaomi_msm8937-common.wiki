@@ -1,3 +1,5 @@
 TODO/issues:<br>
 <s>
+Dark video recording (solve with reduced min shutter speed in sunny_s5k3l8 + hack in camera HAL for min 10fps)
 BT Mac incorrect after switching to binderized BT<br>
+Preview corruption in SnapdragonCam video recording in low light
