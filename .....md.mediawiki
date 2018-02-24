@@ -1,9 +1,11 @@
 TODO/issues:<br>
-<s>
-Dark video recording (solve with reduced min shutter speed in sunny_s5k3l8 + hack in camera HAL for min 7fps)<br>
-</s>
 BT Mac incorrect after switching to binderized BT<br>
 
-Possibly impossible to fix:<br>
-Preview corruption in SnapdragonCam video recording in low light<br>
-Incorrect max fps of 24 (should be 30) reported in CamApi2 which caused camera in several apps to fail if 30fps requested<br>
+Camera:<br>
+HAL1: Preview corruption in SnapdragonCam video recording mode in low light<br>
+HAL1&3: Incorrect max fps of 24 (should be 30) reported which caused camera in several apps to fail if 30fps requested
+ Reproduce:
+ - Open WhatsApp with HAL3
+ - Open OpenCamera with HAL1
+<br>
+HAL3: Make minimum FPS 7 to improve recording exposure under low light like in the case of HAL1<br>
