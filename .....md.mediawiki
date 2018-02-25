@@ -2,7 +2,7 @@ TODO/issues:<br>
 BT Mac incorrect after switching to binderized BT<br>
 
 Camera:<br>
-HAL1: Preview corruption in SnapdragonCam video recording mode in low light<br>
+<s>HAL1: Preview corruption in SnapdragonCam video recording mode in low light<br></s>
 HAL1&3: Incorrect max fps of 24 (should be 30) reported which caused camera in several apps to fail if 30fps requested
  Reproduce:
  - Open WhatsApp with HAL3
