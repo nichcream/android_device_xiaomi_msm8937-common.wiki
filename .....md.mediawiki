@@ -1,5 +1,6 @@
 TODO/issues:<br>
-BT Mac incorrect after switching to binderized BT<br>
+BT Mac incorrect after switching to binderized BT
+ Persists across reboots, but doesn't resemble wlan mac like it used to<br>
 
 Camera:<br>
 <s>HAL1: Preview corruption in SnapdragonCam video recording mode in low light<br></s>
