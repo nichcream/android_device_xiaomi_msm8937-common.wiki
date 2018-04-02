@@ -1,7 +1,6 @@
 TODO/issues:<br>
-BT Mac incorrect after switching to binderized BT
- Persists across reboots, but doesn't resemble wlan mac like it used to<br>
-
+UCE shim svc
+Qti-telephony-common
 Camera:<br>
 <s>HAL1: Preview corruption in SnapdragonCam video recording mode in low light<br></s>
 HAL1&3: Incorrect max fps of 24 (should be 30) reported which caused camera in several apps to fail if 30fps requested
