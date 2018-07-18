@@ -1,2 +1,6 @@
-TODO/issues:<br>
-Qti-telephony-common
+{| style="text-align:center" width="100%;"
+|-
+! // || \\
+|-
+! // || \\
+|}
