@@ -1,6 +1,6 @@
 {| style="text-align:center" width="100%;"
 |-
-! Alleged messed up call number || target's phone number is registered with the receiver's phone number appended. I do not have this issue. So to those people who keep spamming my PM for this, do it with logs or gtfo.
+! Alleged messed up call number || caller's phone number is registered with the receiver's phone number appended. I do not have this issue. So to those people who keep spamming my PM for this, do it with logs or gtfo.
 |-
 ! WhatsApp autofocus || Focus is reset right before capturing. Doesn't reset if the focus was input by the user.
 |-
