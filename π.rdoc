@@ -4,3 +4,24 @@
     <project path="kernel/xiaomi/msm8937" name="nichcream/wingtech_kernel_msm8937" remote="github" revision="lineage-16.0" />
     <project path="vendor/xiaomi" name="nichcream/proprietary_vendor_xiaomi" remote="github" revision="lineage-16.0" />
 </manifest>
+
+#!/bin/bash
+
+. build/envsetup.sh
+
+# bionic
+pushd bionic
+git revert 82bcdd6 e4c8e3d
+popd
+
+# frameworks/base
+repopick 229612 # Performance: Memory Optimizations.
+repopick -t p-display-shrink
+
+# hardware/interfaces
+repopick 225506 # Camed HAL extension: Added support in HIDL for Extended FD.
+repopick 225507 # camera: Only link and use vendor.qti.hardware.camera.device if specified
+repopick -t wifi-dual-interface
+
+# frameworks/opt/telephony
+repopick -t pie-qc-telephony-ext
