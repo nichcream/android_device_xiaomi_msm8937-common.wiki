@@ -1,11 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
     <project path="device/xiaomi/land" name="nichcream/android_device_xiaomi_land" remote="github" revision="lineage-16.0" />
-    <project path="kernel/xiaomi/msm8937" name="nichcream/wingtech_kernel_msm8937" remote="github" revision="lineage-15.1" />
+    <project path="kernel/xiaomi/msm8937" name="nichcream/wingtech_kernel_msm8937" remote="github" revision="lineage-16.0" />
     <project path="vendor/xiaomi" name="nichcream/proprietary_vendor_xiaomi" remote="github" revision="lineage-16.0" />
-    <project path="vendor/xiaomi" name="nichcream/proprietary_vendor_xiaomi" remote="github" revision="lineage-16.0" />
-    <project path="hardware/qcom/audio-caf/msm8996" name="LineageOS/android_hardware_qcom_audio" groups="pdk,qcom,qcom_display" revision="lineage-15.1-caf-8996" />
-    <project path="hardware/qcom/display-caf/msm8996" name="LineageOS/android_hardware_qcom_display" groups="pdk,qcom,qcom_display" revision="lineage-15.1-caf-8996" />
-    <project path="hardware/qcom/media-caf/msm8996" name="LineageOS/android_hardware_qcom_media" groups="pdk,qcom,qcom_display" revision="lineage-15.1-caf-8996" />
-
 </manifest>
