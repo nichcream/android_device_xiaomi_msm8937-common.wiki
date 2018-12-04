@@ -29,5 +29,5 @@ repopick -t wifi-dual-interface
 # frameworks/opt/telephony
 repopick 234990 # Ims: Enable ImsSettings
 
-# packages/apps/Snao
+# packages/apps/Snap
 repopick -t pie-snap
