@@ -31,3 +31,5 @@ repopick 234990 # Ims: Enable ImsSettings
 
 # packages/apps/Snap
 repopick -t pie-snap
+
+repopick -t pie-hw-fde
