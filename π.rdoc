@@ -13,7 +13,12 @@
 
 # bionic
 pushd bionic
-git revert 82bcdd6 e4c8e3d
+git revert 82bcdd6 e4c8e3d # might cause regressions
+popd
+
+# device/lineage/sepolicy
+pushd device/lineage/sepolicy
+git revert 837e029 # suspected to cause slow booting
 popd
 
 # device/qcom/sepolicy
