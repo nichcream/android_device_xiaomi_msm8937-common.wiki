@@ -21,9 +21,6 @@ pushd device/lineage/sepolicy
 git revert 837e029 # suspected to cause slow booting
 popd
 
-# device/qcom/sepolicy
-repopick -t pie-qcom-sepolicy
-
 # frameworks/base
 repopick 229612 # Performance: Memory Optimizations.
 repopick -t p-display-shrink
