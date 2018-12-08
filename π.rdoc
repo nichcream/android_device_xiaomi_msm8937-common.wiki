@@ -31,7 +31,6 @@ repopick -t p-display-shrink
 # hardware/interfaces
 repopick 225506 # Camed HAL extension: Added support in HIDL for Extended FD.
 repopick 225507 # camera: Only link and use vendor.qti.hardware.camera.device if specified
-repopick -t wifi-dual-interface
 
 # frameworks/opt/telephony
 repopick 234990 # Ims: Enable ImsSettings
