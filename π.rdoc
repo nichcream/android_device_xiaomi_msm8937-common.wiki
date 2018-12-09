@@ -7,7 +7,7 @@
     <project path="vendor/qcom/opensource/cryptfs_hw" name="LineageOS/android_vendor_qcom_opensource_cryptfs_hw" />
 </manifest>
 
-#!/bin/bash
+----
 
 . build/envsetup.sh
 
