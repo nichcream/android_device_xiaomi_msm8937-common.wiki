@@ -13,24 +13,25 @@
 
 # bionic
 pushd bionic
+git fetch https://github.com/LineageOS/android_bionic lineage-16.0 --depth=15
 git revert 82bcdd6 e4c8e3d # might cause regressions
+
 popd
 
 # device/lineage/sepolicy
 pushd device/lineage/sepolicy
+git fetch https://github.com/LineageOS/android_device_lineage_sepolicy lineage-16.0 --depth=5
 git revert 837e029 # suspected to cause slow booting
+
 popd
 
 # frameworks/base
 repopick 229612 # Performance: Memory Optimizations.
-repopick -t p-display-shrink
+#repopick -t p-display-shrink
 
 # hardware/interfaces
 repopick 225506 # Camed HAL extension: Added support in HIDL for Extended FD.
 repopick 225507 # camera: Only link and use vendor.qti.hardware.camera.device if specified
-
-# frameworks/opt/telephony
-repopick 234990 # Ims: Enable ImsSettings
 
 # packages/apps/Snap
 repopick -t pie-snap
