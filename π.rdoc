@@ -32,14 +32,7 @@ repopick 229612 # Performance: Memory Optimizations.
 
 # hardware/interfaces
 repopick 225506 # Camed HAL extension: Added support in HIDL for Extended FD.
-repopick 225507 # camera: Only link and use vendor.qti.hardware.camera.device if specified
-
-# packages/apps/Settings
-pushd packages/apps/Settings
-git fetch https://github.com/LineageOS/android_packages_apps_Settings lineage-16.0 --depth=30
-git revert b4468d81
-
-popd
+#repopick 225507 # camera: Only link and use vendor.qti.hardware.camera.device if specified
 
 # packages/apps/Snap
 repopick -t pie-snap
