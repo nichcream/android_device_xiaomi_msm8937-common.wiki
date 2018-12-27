@@ -26,11 +26,9 @@ git revert 837e029 # suspected to cause slow booting
 
 popd
 
-# frameworks/base
-repopick 229612 # Performance: Memory Optimizations.
-
 # hardware/interfaces
 repopick 225506 # Camed HAL extension: Added support in HIDL for Extended FD.
 #repopick 225507 # camera: Only link and use vendor.qti.hardware.camera.device if specified
 
 repopick -t pie-hw-fde
+repopick -t pie-qcom-wfd
