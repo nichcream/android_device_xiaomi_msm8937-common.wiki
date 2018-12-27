@@ -28,15 +28,9 @@ popd
 
 # frameworks/base
 repopick 229612 # Performance: Memory Optimizations.
-#repopick -t p-display-shrink
 
 # hardware/interfaces
 repopick 225506 # Camed HAL extension: Added support in HIDL for Extended FD.
 #repopick 225507 # camera: Only link and use vendor.qti.hardware.camera.device if specified
-
-# packages/apps/Snap
-repopick -t pie-snap
-# or
-git fetch https://github.com/LineageOS/android_packages_apps_Snap refs/changes/23/233223/11 && git checkout FETCH_HEAD
 
 repopick -t pie-hw-fde
