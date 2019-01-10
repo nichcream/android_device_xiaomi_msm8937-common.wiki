@@ -20,10 +20,6 @@ git revert 82bcdd6 e4c8e3d # might cause regressions
 popd
 
 # device/lineage/sepolicy
-pushd device/lineage/sepolicy
-git fetch https://github.com/LineageOS/android_device_lineage_sepolicy lineage-16.0 --depth=6
-git revert 837e029 # suspected to cause slow booting
-
-popd
+repopick 236446 # common: Improve label of I/O sched tuning nodes
 
 repopick -t pie-qcom-wfd
