@@ -23,3 +23,4 @@ popd
 repopick 236446 # common: Improve label of I/O sched tuning nodes
 
 repopick -t pie-qcom-wfd
+repopick -t pie-network-traffic
