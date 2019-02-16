@@ -20,4 +20,3 @@ git revert 82bcdd6 e4c8e3d # might cause regressions
 popd
 
 repopick -t pie-qcom-wfd
-repopick -t pie-network-traffic
