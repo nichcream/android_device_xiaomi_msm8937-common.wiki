@@ -19,4 +19,7 @@ git revert 82bcdd6 e4c8e3d # might cause regressions
 
 popd
 
+# lineage-sdk
+repopick 241779 # sdk: Change night/day mode transition behavior
+
 repopick -t pie-qcom-wfd
